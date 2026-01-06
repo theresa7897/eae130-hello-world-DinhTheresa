@@ -8,7 +8,7 @@ from scipy.integrate import quad
 print("Hello, EAE 130!")
 
 # Personal introduction 
-print("My name is <Theresa Dinh> and I am using <Mac>.")
+print("My name is Theresa Dinh and I am using Mac.")
 
 # ---------------------------------------------------------------------
 # NUMPY TEST
